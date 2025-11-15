@@ -1,0 +1,54 @@
+hinton2015distilling:
+  type: web
+  title: Distilling the Knowledge in a Neural Network
+  author:
+    - Geoffrey E. Hinton
+    - Oriol Vinyals
+    - Jeffrey Dean
+  date: 2015
+  url: https://arxiv.org/abs/1503.02531
+  url-date: 2025-11-11
+
+Vaswani2017AttentionIA:
+  type: web
+  title: Attention is All you Need
+  author:
+    - Ashish Vaswani
+    - Noam M. Shazeer
+    - Niki Parmar
+    - Jakob Uszkoreit
+    - Llion Jones
+    - Aidan N. Gomez
+    - Lukasz Kaiser
+    - Illia Polosukhin
+  date: 2017
+  url: https://arxiv.org/abs/1706.03762
+  url-date: 2025-11-11
+
+Molnar:
+  type: web
+  title: Interpretable Machine Learning
+  author: Christoph Molnar
+  date: 2021
+  url: https://christophm.github.io/interpretable-ml-book/
+  url-date: 2025-11-11
+
+Alvarez:
+  type: web
+  title: On the robustness of interpretability methods
+  author:
+    - D. Alvarez-Melis
+    - T. S. Jaakkola
+  date: 2018
+  url: https://arxiv.org/abs/1806.08049
+  url-date: 2025-11-11
+
+Shap:
+  type: web
+  title: A Unified Approach to Interpreting Model Predictions
+  author:
+    - Scott M. Lundberg
+    - Su-In Lee
+  date: 2017
+  url: https://arxiv.org/abs/1705.07874
+  url-date: 2025-11-11
